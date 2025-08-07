@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | NGO Impact Hub</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fngoimpact1629back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <nav class="bg-surface shadow-minimal sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="assets/img/logo_LSF.png" alt="Impact Hub Logo" class="h-10 w-20 object-contain" />
+            </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-fast">Home</a>
+                    <a href="about_us.html" class="text-primary font-semibold">About</a>
+                    <a href="projects.html" class="text-text-secondary hover:text-primary transition-fast">Projects</a>
+                    <a href="programs.html" class="text-text-secondary hover:text-primary transition-fast">Programs</a>
+                    <a href="impact_stories.html" class="text-text-secondary hover:text-primary transition-fast">Stories</a>
+                    <a href="contact.html" class="text-text-secondary hover:text-primary transition-fast">Contact</a>
+                    <button class="btn-accent">Donate Now</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-primary hover:text-primary">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            
+
+   
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden bg-surface border-t border-border">
+                <div class="px-2 pt-2 pb-3 space-y-1">
+                    <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Home</a>
+                    <a href="about_us.html" class="block px-3 py-2 text-primary font-semibold">About</a>
+                    <a href="projects.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Projects</a>
+                    <a href="programs.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Programs</a>
+                    <a href="impact_stories.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Stories</a>
+                    <a href="contact.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Contact</a>
+                    <div class="px-3 py-2">
+                        <button class="btn-accent w-full">Donate Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 1200 600" fill="none">
+                <path d="M0 300C200 200 400 400 600 300C800 200 1000 400 1200 300V600H0V300Z" fill="currentColor" class="text-primary"/>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-inter font-bold text-text-primary mb-6">Our Story of Impact</h1>
+                <p class="text-xl md:text-2xl text-text-secondary max-w-4xl mx-auto mb-8">From a single moment of inspiration to a global movement for change. Discover the journey that transformed compassion into action and hope into reality.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="btn-primary text-lg px-8 py-4" onclick="scrollToSection('founding-story')">Our Beginning</button>
+                    <button class="btn-secondary text-lg px-8 py-4" onclick="scrollToSection('mission-vision')">Mission & Vision</button>
+                    <button class="bg-white text-primary px-8 py-4 rounded-lg font-inter font-semibold hover:bg-primary-50 transition-all duration-300" onclick="scrollToSection('team-profiles')">Meet Our Team</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founding Story Timeline -->
+    <section id="founding-story" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">The Spark That Started It All</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">Every great movement begins with a single moment of clarity. Here's the story of how one person's encounter with injustice became a catalyst for global change.</p>
+            </div>
+
+            <!-- Interactive Timeline -->
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-primary h-full hidden md:block"></div>
+                
+                <!-- Timeline Items -->
+                <div class="space-y-12 md:space-y-16">
+                    <!-- 2018 - The Founding Moment -->
+                    <div class="timeline-item relative" data-year="2018">
+                        <div class="flex flex-col md:flex-row items-center">
+                            <div class="md:w-1/2 md:pr-8 mb-8 md:mb-0">
+                                <div class="card hover:shadow-elevated transition-all duration-300 cursor-pointer" onclick="toggleTimelineContent('founding-moment')">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-inter font-bold text-lg">1</div>
+                                        <div class="ml-4">
+                                            <h3 class="text-2xl font-inter font-bold text-text-primary">The Founding Moment</h3>
+                                            <p class="text-primary font-semibold">2018 - Rural Kenya</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary mb-4">Dr. Sarah Mitchell's life-changing encounter with a community struggling for clean water access sparked the vision for Impact Hub.</p>
+                                    <div class="flex items-center text-primary hover:text-primary-700 transition-colors">
+                                        <span class="font-semibold">Read Full Story</span>
+                                        <svg class="w-4 h-4 ml-2 transform transition-transform" id="founding-moment-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8">
+                                <img src="https://images.pexels.com/photos/6647019/pexels-photo-6647019.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Dr. Sarah Mitchell with community members in Kenya" class="w-full h-64 object-cover rounded-lg shadow-minimal" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            </div>
+                        </div>
+                        <!-- Expandable Content -->
+                        <div id="founding-moment-content" class="hidden mt-8 bg-primary-50 rounded-lg p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-4">The Moment Everything Changed</h4>
+                                    <p class="text-text-secondary mb-4">While conducting research on sustainable development, Dr. Sarah Mitchell witnessed 8-year-old Amara walking 6 miles daily to fetch contaminated water for her family. That evening, as Sarah watched Amara's mother boil the murky water over a smoky fire, she realized that access to clean water wasn't just a convenience—it was the foundation for education, health, and hope.</p>
+                                    <p class="text-text-secondary">"I couldn't sleep that night," Sarah recalls. "I kept thinking about all the Amaras around the world whose potential was being limited by something as basic as clean water. That's when I knew I had to act."</p>
+                                </div>
+                                <div>
+                                    <img src="https://images.pixabay.com/photo/2018/07/14/11/33/earth-3537401_1920.jpg" alt="Archival photo from the founding trip" class="w-full h-48 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                    <p class="text-sm text-text-secondary mt-2 italic">The well that started it all - now serving 247 people daily</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2019 - First Project -->
+                    <div class="timeline-item relative" data-year="2019">
+                        <div class="flex flex-col md:flex-row-reverse items-center">
+                            <div class="md:w-1/2 md:pl-8 mb-8 md:mb-0">
+                                <div class="card hover:shadow-elevated transition-all duration-300 cursor-pointer" onclick="toggleTimelineContent('first-project')">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white font-inter font-bold text-lg">2</div>
+                                        <div class="ml-4">
+                                            <h3 class="text-2xl font-inter font-bold text-text-primary">First Water Well</h3>
+                                            <p class="text-secondary font-semibold">2019 - Kibera, Kenya</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary mb-4">With $15,000 raised from friends and family, we completed our first water well project, serving 247 people in Amara's community.</p>
+                                    <div class="flex items-center text-secondary hover:text-secondary-800 transition-colors">
+                                        <span class="font-semibold">Project Details</span>
+                                        <svg class="w-4 h-4 ml-2 transform transition-transform" id="first-project-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-1/2 md:pr-8">
+                                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=800&auto=format&fit=crop" alt="Community celebrating the first water well" class="w-full h-64 object-cover rounded-lg shadow-minimal" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            </div>
+                        </div>
+                        <!-- Expandable Content -->
+                        <div id="first-project-content" class="hidden mt-8 bg-secondary-50 rounded-lg p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <div class="text-3xl font-inter font-bold text-secondary mb-2">247</div>
+                                    <p class="text-text-secondary">People Served Daily</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-3xl font-inter font-bold text-secondary mb-2">6 hrs</div>
+                                    <p class="text-text-secondary">Daily Time Saved</p>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-3xl font-inter font-bold text-secondary mb-2">89%</div>
+                                    <p class="text-text-secondary">Reduction in Waterborne Illness</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2020 - Expansion -->
+                    <div class="timeline-item relative" data-year="2020">
+                        <div class="flex flex-col md:flex-row items-center">
+                            <div class="md:w-1/2 md:pr-8 mb-8 md:mb-0">
+                                <div class="card hover:shadow-elevated transition-all duration-300 cursor-pointer" onclick="toggleTimelineContent('expansion')">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-inter font-bold text-lg">3</div>
+                                        <div class="ml-4">
+                                            <h3 class="text-2xl font-inter font-bold text-text-primary">Global Expansion</h3>
+                                            <p class="text-accent font-semibold">2020 - Multi-Country Launch</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary mb-4">Despite pandemic challenges, we expanded to Bangladesh and Brazil, launching education and reforestation programs alongside water initiatives.</p>
+                                    <div class="flex items-center text-accent hover:text-accent-800 transition-colors">
+                                        <span class="font-semibold">Growth Story</span>
+                                        <svg class="w-4 h-4 ml-2 transform transition-transform" id="expansion-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8">
+                                <img src="https://images.pixabay.com/photo/2016/11/23/15/48/audience-1853662_1920.jpg" alt="Team meeting during expansion phase" class="w-full h-64 object-cover rounded-lg shadow-minimal" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            </div>
+                        </div>
+                        <!-- Expandable Content -->
+                        <div id="expansion-content" class="hidden mt-8 bg-accent-50 rounded-lg p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-4">Adapting Through Crisis</h4>
+                                    <p class="text-text-secondary mb-4">The COVID-19 pandemic forced us to innovate. We developed remote monitoring systems, partnered with local organizations, and created digital training programs that allowed us to continue our work safely while expanding our reach.</p>
+                                    <ul class="space-y-2 text-text-secondary">
+                                        <li class="flex items-center">
+                                            <svg class="w-4 h-4 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                            </svg>
+                                            3 new countries added
+                                        </li>
+                                        <li class="flex items-center">
+                                            <svg class="w-4 h-4 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                            </svg>
+                                            15 local partnerships formed
+                                        </li>
+                                        <li class="flex items-center">
+                                            <svg class="w-4 h-4 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                            </svg>
+                                            Digital training platform launched
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="bg-surface rounded-lg p-4">
+                                        <h5 class="font-inter font-semibold text-text-primary mb-2">Bangladesh Education Program</h5>
+                                        <p class="text-sm text-text-secondary">156 girls completed secondary education</p>
+                                    </div>
+                                    <div class="bg-surface rounded-lg p-4">
+                                        <h5 class="font-inter font-semibold text-text-primary mb-2">Brazil Reforestation Initiative</h5>
+                                        <p class="text-sm text-text-secondary">50,000 trees planted across 2,500 acres</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2023 - Recognition -->
+                    <div class="timeline-item relative" data-year="2023">
+                        <div class="flex flex-col md:flex-row-reverse items-center">
+                            <div class="md:w-1/2 md:pl-8 mb-8 md:mb-0">
+                                <div class="card hover:shadow-elevated transition-all duration-300 cursor-pointer" onclick="toggleTimelineContent('recognition')">
+                                    <div class="flex items-center mb-4">
+                                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-inter font-bold text-lg">4</div>
+                                        <div class="ml-4">
+                                            <h3 class="text-2xl font-inter font-bold text-text-primary">Global Recognition</h3>
+                                            <p class="text-primary font-semibold">2023 - Awards & Certifications</p>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary mb-4">Achieved 4-star Charity Navigator rating, UN SDG Partnership recognition, and served over 15,000 beneficiaries across 12 countries.</p>
+                                    <div class="flex items-center text-primary hover:text-primary-700 transition-colors">
+                                        <span class="font-semibold">View Achievements</span>
+                                        <svg class="w-4 h-4 ml-2 transform transition-transform" id="recognition-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:w-1/2 md:pr-8">
+                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800&auto=format&fit=crop" alt="Award ceremony and recognition event" class="w-full h-64 object-cover rounded-lg shadow-minimal" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            </div>
+                        </div>
+                        <!-- Expandable Content -->
+                        <div id="recognition-content" class="hidden mt-8 bg-primary-50 rounded-lg p-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div>
+                                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-4">Milestones Achieved</h4>
+                                    <div class="space-y-4">
+                                        <div class="flex items-center">
+                                            <svg class="w-8 h-8 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                            </svg>
+                                            <div>
+                                                <p class="font-inter font-semibold text-text-primary">4-Star Charity Navigator Rating</p>
+                                                <p class="text-sm text-text-secondary">Top 3% of all charities nationwide</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center">
+                                            <svg class="w-8 h-8 text-primary mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                            </svg>
+                                            <div>
+                                                <p class="font-inter font-semibold text-text-primary">UN SDG Partnership</p>
+                                                <p class="text-sm text-text-secondary">Official partner for Goals 6, 4, and 15</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="text-center bg-surface rounded-lg p-4">
+                                        <div class="text-2xl font-inter font-bold text-primary mb-1">15,892</div>
+                                        <p class="text-sm text-text-secondary">Lives Impacted</p>
+                                    </div>
+                                    <div class="text-center bg-surface rounded-lg p-4">
+                                        <div class="text-2xl font-inter font-bold text-secondary mb-1">12</div>
+                                        <p class="text-sm text-text-secondary">Countries</p>
+                                    </div>
+                                    <div class="text-center bg-surface rounded-lg p-4">
+                                        <div class="text-2xl font-inter font-bold text-accent mb-1">47</div>
+                                        <p class="text-sm text-text-secondary">Active Projects</p>
+                                    </div>
+                                    <div class="text-center bg-surface rounded-lg p-4">
+                                        <div class="text-2xl font-inter font-bold text-primary mb-1">1,247</div>
+                                        <p class="text-sm text-text-secondary">Volunteers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section id="mission-vision" class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Our Mission & Vision</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">Guided by unwavering principles and driven by measurable impact, we transform communities through sustainable development initiatives.</p>
+            </div>
+
+            <!-- Mission Statement -->
+            <div class="mb-16">
+                <div class="bg-surface rounded-2xl p-8 md:p-12 shadow-elevated">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">Our Mission</h3>
+                    </div>
+                    <blockquote class="text-2xl md:text-3xl font-accent text-center text-text-primary leading-relaxed mb-8 border-l-4 border-primary pl-6">
+                        "To create lasting positive change in underserved communities worldwide by providing sustainable solutions to basic human needs, empowering local leadership, and fostering environments where every person can thrive with dignity and hope."
+                    </blockquote>
+                    
+                    <!-- Animated Statistics -->
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
+                        <div class="text-center">
+                            <div class="impact-counter text-primary" id="mission-stat-1">87%</div>
+                            <p class="text-text-secondary mt-2">Funds to Programs</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="impact-counter text-secondary" id="mission-stat-2">15,892</div>
+                            <p class="text-text-secondary mt-2">Lives Transformed</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="impact-counter text-accent" id="mission-stat-3">12</div>
+                            <p class="text-text-secondary mt-2">Countries Served</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="impact-counter text-primary" id="mission-stat-4">98%</div>
+                            <p class="text-text-secondary mt-2">Project Success Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision Statement -->
+            <div class="mb-16">
+                <div class="bg-surface rounded-2xl p-8 md:p-12 shadow-elevated">
+                    <div class="text-center mb-8">
+                        <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-3xl md:text-4xl font-inter font-bold text-text-primary mb-6">Our Vision</h3>
+                    </div>
+                    <blockquote class="text-2xl md:text-3xl font-accent text-center text-text-primary leading-relaxed border-l-4 border-secondary pl-6">
+                        "A world where geographic location, economic circumstances, or social barriers never determine a person's access to clean water, quality education, healthcare, and opportunities for prosperity."
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Core Values -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-3">Transparency</h4>
+                    <p class="text-text-secondary">Every dollar tracked, every impact measured, every decision made with complete openness to our supporters and beneficiaries.</p>
+                </div>
+
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-3">Community-Led</h4>
+                    <p class="text-text-secondary">Local voices guide every project. We amplify community wisdom and ensure sustainable solutions emerge from within.</p>
+                </div>
+
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-inter font-semibold text-text-primary mb-3">Measurable Impact</h4>
+                    <p class="text-text-secondary">Data-driven decisions, evidence-based programs, and rigorous monitoring ensure every initiative creates lasting change.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Our Methodology</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">A systematic approach to sustainable development that ensures lasting impact through community partnership and evidence-based solutions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Step 1: Assessment -->
+                <div class="relative">
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center h-full">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-inter font-bold text-sm">1</div>
+                        <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Community Assessment</h3>
+                        <p class="text-text-secondary mb-4">Deep listening sessions with community leaders, needs analysis, and resource mapping to understand root challenges.</p>
+                        <div class="text-sm text-primary font-semibold">3-6 months</div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Step 2: Design -->
+                <div class="relative">
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center h-full">
+                        <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-inter font-bold text-sm">2</div>
+                        <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Collaborative Design</h3>
+                        <p class="text-text-secondary mb-4">Co-creating solutions with community members, incorporating local knowledge and ensuring cultural appropriateness.</p>
+                        <div class="text-sm text-secondary font-semibold">2-4 months</div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Step 3: Implementation -->
+                <div class="relative">
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center h-full">
+                        <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-inter font-bold text-sm">3</div>
+                        <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Implementation</h3>
+                        <p class="text-text-secondary mb-4">Executing projects with local partners, training community members, and building sustainable infrastructure.</p>
+                        <div class="text-sm text-accent font-semibold">6-18 months</div>
+                    </div>
+                    <!-- Arrow -->
+                    <div class="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Step 4: Monitoring -->
+                <div class="relative">
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center h-full">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-inter font-bold text-sm">4</div>
+                        <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">Long-term Monitoring</h3>
+                        <p class="text-text-secondary mb-4">Continuous impact measurement, community feedback collection, and adaptive management for sustained success.</p>
+                        <div class="text-sm text-primary font-semibold">Ongoing</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Methodology Results -->
+            <div class="mt-16 bg-gradient-to-r from-primary-50 to-secondary-50 rounded-2xl p-8">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">Methodology Results</h3>
+                    <p class="text-text-secondary">Our systematic approach delivers measurable, sustainable outcomes</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-3xl font-inter font-bold text-primary mb-2">98%</div>
+                        <p class="text-text-secondary">Project Success Rate</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-inter font-bold text-secondary mb-2">5.2 years</div>
+                        <p class="text-text-secondary">Average Project Lifespan</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-inter font-bold text-accent mb-2">94%</div>
+                        <p class="text-text-secondary">Community Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Profiles Section -->
+    <section id="team-profiles" class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Meet Our Team</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">Passionate individuals from diverse backgrounds united by a shared commitment to creating positive change in the world.</p>
+            </div>
+
+            <!-- Leadership Team -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-inter font-bold text-text-primary text-center mb-12">Leadership Team</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Founder & CEO -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Dr. Sarah Mitchell, Founder & CEO" class="w-32 h-32 rounded-full object-cover mx-auto mb-6" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-xl font-inter font-semibold text-text-primary mb-2">Dr. Sarah Mitchell</h4>
+                        <p class="text-primary font-semibold mb-4">Founder & CEO</p>
+                        <p class="text-text-secondary mb-4">Former UN Development Programme specialist with 15 years in sustainable development. Sarah's encounter with water scarcity in Kenya sparked the creation of Impact Hub.</p>
+                        <div class="flex justify-center space-x-3">
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- COO -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1920.jpg" alt="Marcus Johnson, Chief Operating Officer" class="w-32 h-32 rounded-full object-cover mx-auto mb-6" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-xl font-inter font-semibold text-text-primary mb-2">Marcus Johnson</h4>
+                        <p class="text-secondary font-semibold mb-4">Chief Operating Officer</p>
+                        <p class="text-text-secondary mb-4">Former Peace Corps volunteer and operations expert. Marcus ensures our programs run efficiently and sustainably across all 12 countries where we operate.</p>
+                        <div class="flex justify-center space-x-3">
+                            <a href="javascript:void(0)" class="text-secondary hover:text-secondary-800 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="text-secondary hover:text-secondary-800 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Program Director -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616c9c0d8e4?q=80&w=400&auto=format&fit=crop" alt="Dr. Priya Sharma, Program Director" class="w-32 h-32 rounded-full object-cover mx-auto mb-6" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-xl font-inter font-semibold text-text-primary mb-2">Dr. Priya Sharma</h4>
+                        <p class="text-accent font-semibold mb-4">Program Director</p>
+                        <p class="text-text-secondary mb-4">Public health specialist with expertise in community-based interventions. Priya designs and oversees our health and education programs across South Asia and Africa.</p>
+                        <div class="flex justify-center space-x-3">
+                            <a href="javascript:void(0)" class="text-accent hover:text-accent-800 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="javascript:void(0)" class="text-accent hover:text-accent-800 transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Staff -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-inter font-bold text-text-primary text-center mb-12">Key Staff</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Finance Director -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="James Chen, Finance Director" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-lg font-inter font-semibold text-text-primary mb-1">James Chen</h4>
+                        <p class="text-primary font-semibold text-sm mb-2">Finance Director</p>
+                        <p class="text-text-secondary text-sm">Former Big 4 auditor ensuring financial transparency and accountability.</p>
+                    </div>
+
+                    <!-- Communications Manager -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.pixabay.com/photo/2017/06/26/02/47/man-2442565_1920.jpg" alt="Elena Rodriguez, Communications Manager" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-lg font-inter font-semibold text-text-primary mb-1">Elena Rodriguez</h4>
+                        <p class="text-secondary font-semibold text-sm mb-2">Communications Manager</p>
+                        <p class="text-text-secondary text-sm">Storyteller and advocate amplifying community voices globally.</p>
+                    </div>
+
+                    <!-- Field Coordinator -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop" alt="David Ochieng, Field Coordinator" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-lg font-inter font-semibold text-text-primary mb-1">David Ochieng</h4>
+                        <p class="text-accent font-semibold text-sm mb-2">Field Coordinator</p>
+                        <p class="text-text-secondary text-sm">Local leader managing on-ground operations in East Africa.</p>
+                    </div>
+
+                    <!-- Volunteer Manager -->
+                    <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                        <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Lisa Thompson, Volunteer Manager" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <h4 class="text-lg font-inter font-semibold text-text-primary mb-1">Lisa Thompson</h4>
+                        <p class="text-primary font-semibold text-sm mb-2">Volunteer Manager</p>
+                        <p class="text-text-secondary text-sm">Connecting passionate volunteers with meaningful opportunities worldwide.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why We Joined Section -->
+            <div class="bg-surface rounded-2xl p-8 md:p-12 shadow-elevated">
+                <h3 class="text-2xl font-inter font-bold text-text-primary text-center mb-8">Why We Joined the Mission</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-primary-50 rounded-lg p-6">
+                        <blockquote class="testimonial-quote mb-4">
+                            "After seeing the direct impact of clean water on children's education in my first field visit, I knew this was where I needed to dedicate my career. Every day, we're not just building wells—we're building futures."
+                        </blockquote>
+                        <div class="flex items-center">
+                            <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1920.jpg" alt="Marcus Johnson" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <p class="font-inter font-semibold text-text-primary">Marcus Johnson</p>
+                                <p class="text-sm text-text-secondary">Chief Operating Officer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-secondary-50 rounded-lg p-6">
+                        <blockquote class="testimonial-quote mb-4">
+                            "Working with communities to design their own solutions has taught me that the best development work happens when we listen more than we speak. Our role is to amplify existing wisdom, not impose external solutions."
+                        </blockquote>
+                        <div class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616c9c0d8e4?q=80&w=400&auto=format&fit=crop" alt="Dr. Priya Sharma" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div>
+                                <p class="font-inter font-semibold text-text-primary">Dr. Priya Sharma</p>
+                                <p class="text-sm text-text-secondary">Program Director</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparency & Certifications Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Transparency & Accountability</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">We believe transparency builds trust. Access our certifications, financial reports, and impact data to see exactly how your support creates change.</p>
+            </div>
+
+            <!-- Certifications Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Charity Navigator -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">4-Star Charity Navigator</h3>
+                    <p class="text-text-secondary mb-6">Highest rating for financial health, accountability, and transparency. Top 3% of all charities nationwide.</p>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-accent hover:text-accent-800 font-semibold transition-colors">
+                        View Full Report
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- GuideStar -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">GuideStar Platinum Seal</h3>
+                    <p class="text-text-secondary mb-6">Demonstrates commitment to transparency by sharing comprehensive information about our programs and impact.</p>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-secondary hover:text-secondary-800 font-semibold transition-colors">
+                        View Profile
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- BBB Accredited -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold text-text-primary mb-4">BBB Accredited Charity</h3>
+                    <p class="text-text-secondary mb-6">Meets all 20 standards for charity accountability, including governance, effectiveness, and honest solicitation.</p>
+                    <a href="javascript:void(0)" class="inline-flex items-center text-primary hover:text-primary-700 font-semibold transition-colors">
+                        View Rating
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Financial Transparency -->
+            <div class="bg-gradient-to-r from-primary-50 to-secondary-50 rounded-2xl p-8 md:p-12 mb-16">
+                <div class="text-center mb-8">
+                    <h3 class="text-3xl font-inter font-bold text-text-primary mb-4">Financial Transparency</h3>
+                    <p class="text-lg text-text-secondary">See exactly how your donations create impact</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-text-primary font-semibold">Program Services</span>
+                            <span class="text-primary font-bold text-xl">87%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-primary h-4 rounded-full transition-all duration-1000" style="width: 87%"></div>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-text-primary font-semibold">Administrative</span>
+                            <span class="text-secondary font-bold text-xl">8%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-secondary h-4 rounded-full transition-all duration-1000" style="width: 8%"></div>
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="text-text-primary font-semibold">Fundraising</span>
+                            <span class="text-accent font-bold text-xl">5%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-accent h-4 rounded-full transition-all duration-1000" style="width: 5%"></div>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="relative w-64 h-64 mx-auto mb-6">
+                            <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#E5E7EB" stroke-width="8"/>
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#2E7D32" stroke-width="8" stroke-dasharray="218.4 32.8" stroke-linecap="round"/>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-4xl font-inter font-bold text-primary">87¢</div>
+                                    <div class="text-sm text-text-secondary">of every dollar</div>
+                                    <div class="text-sm text-text-secondary">goes directly</div>
+                                    <div class="text-sm text-text-secondary">to programs</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Quick Access to Reports -->
+                        <div class="space-y-3">
+                            <a href="javascript:void(0)" class="block bg-surface rounded-lg p-3 hover:shadow-minimal transition-all duration-300">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-inter font-semibold text-text-primary">2024 Annual Report</span>
+                                    <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="block bg-surface rounded-lg p-3 hover:shadow-minimal transition-all duration-300">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-inter font-semibold text-text-primary">Financial Statements</span>
+                                    <svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="javascript:void(0)" class="block bg-surface rounded-lg p-3 hover:shadow-minimal transition-all duration-300">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-inter font-semibold text-text-primary">Impact Metrics</span>
+                                    <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recognition & Awards Section -->
+    <section class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Recognition & Awards</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">Our commitment to excellence and transparency has been recognized by leading organizations in the nonprofit sector.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <!-- UN Partnership -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">UN SDG Partnership</h3>
+                    <p class="text-text-secondary text-sm mb-3">Official partner for Sustainable Development Goals 6, 4, and 15</p>
+                    <span class="text-xs text-primary font-semibold">2023</span>
+                </div>
+
+                <!-- Global Impact Award -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Global Impact Award</h3>
+                    <p class="text-text-secondary text-sm mb-3">International Development Excellence Award for water access programs</p>
+                    <span class="text-xs text-accent font-semibold">2023</span>
+                </div>
+
+                <!-- Innovation in Development -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Innovation in Development</h3>
+                    <p class="text-text-secondary text-sm mb-3">Recognized for community-led design methodology and digital monitoring systems</p>
+                    <span class="text-xs text-secondary font-semibold">2022</span>
+                </div>
+
+                <!-- Transparency Excellence -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Transparency Excellence</h3>
+                    <p class="text-text-secondary text-sm mb-3">Nonprofit Transparency Initiative Award for open data and impact reporting</p>
+                    <span class="text-xs text-primary font-semibold">2022</span>
+                </div>
+
+                <!-- Community Choice -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Community Choice Award</h3>
+                    <p class="text-text-secondary text-sm mb-3">Voted "Most Trusted NGO" by beneficiary communities across 12 countries</p>
+                    <span class="text-xs text-accent font-semibold">2021</span>
+                </div>
+
+                <!-- Volunteer Excellence -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-inter font-semibold text-text-primary mb-2">Volunteer Excellence</h3>
+                    <p class="text-text-secondary text-sm mb-3">Outstanding Volunteer Program Award for engagement and retention</p>
+                    <span class="text-xs text-secondary font-semibold">2021</span>
+                </div>
+            </div>
+
+            <!-- Media Mentions -->
+            <div class="bg-surface rounded-2xl p-8 shadow-elevated">
+                <h3 class="text-2xl font-inter font-bold text-text-primary text-center mb-8">Featured In</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center opacity-60">
+                    <div class="text-center">
+                        <div class="text-2xl font-inter font-bold text-text-primary">CNN</div>
+                        <p class="text-sm text-text-secondary">Global Impact Report</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-inter font-bold text-text-primary">BBC</div>
+                        <p class="text-sm text-text-secondary">Water Crisis Solutions</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-inter font-bold text-text-primary">Forbes</div>
+                        <p class="text-sm text-text-secondary">Social Impact Leaders</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-inter font-bold text-text-primary">NPR</div>
+                        <p class="text-sm text-text-secondary">Development Innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Members Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-inter font-bold text-text-primary mb-6">Board of Directors</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">Distinguished leaders bringing diverse expertise in governance, finance, development, and strategic oversight to guide our mission.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Board Chair -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Robert Chen, Board Chair" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">Robert Chen</h4>
+                    <p class="text-primary font-semibold text-sm mb-3">Board Chair</p>
+                    <p class="text-text-secondary text-sm mb-4">Former World Bank Director with 25 years in international development finance and policy.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>MBA Harvard Business School</p>
+                        <p>Board Member since 2019</p>
+                    </div>
+                </div>
+
+                <!-- Vice Chair -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.pixabay.com/photo/2017/06/26/02/47/man-2442565_1920.jpg" alt="Dr. Maria Santos, Vice Chair" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">Dr. Maria Santos</h4>
+                    <p class="text-secondary font-semibold text-sm mb-3">Vice Chair</p>
+                    <p class="text-text-secondary text-sm mb-4">Public health expert and former WHO regional director specializing in community health systems.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>MD/PhD Johns Hopkins</p>
+                        <p>Board Member since 2020</p>
+                    </div>
+                </div>
+
+                <!-- Treasurer -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop" alt="Michael Thompson, Treasurer" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">Michael Thompson</h4>
+                    <p class="text-accent font-semibold text-sm mb-3">Treasurer</p>
+                    <p class="text-text-secondary text-sm mb-4">CFO of major foundation with expertise in nonprofit financial management and impact measurement.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>CPA, MBA Wharton</p>
+                        <p>Board Member since 2019</p>
+                    </div>
+                </div>
+
+                <!-- Secretary -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Dr. Aisha Patel, Secretary" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">Dr. Aisha Patel</h4>
+                    <p class="text-primary font-semibold text-sm mb-3">Secretary</p>
+                    <p class="text-text-secondary text-sm mb-4">International law expert specializing in human rights and sustainable development governance.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>JD Yale Law School</p>
+                        <p>Board Member since 2021</p>
+                    </div>
+                </div>
+
+                <!-- Board Member 1 -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.pixabay.com/photo/2016/11/18/19/07/happy-1836445_1920.jpg" alt="James Wilson, Board Member" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">James Wilson</h4>
+                    <p class="text-secondary font-semibold text-sm mb-3">Board Member</p>
+                    <p class="text-text-secondary text-sm mb-4">Technology entrepreneur and philanthropist with focus on digital solutions for development challenges.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>BS MIT, Founder TechForGood</p>
+                        <p>Board Member since 2022</p>
+                    </div>
+                </div>
+
+                <!-- Board Member 2 -->
+                <div class="card hover:shadow-elevated transition-all duration-300 text-center">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=300&auto=format&fit=crop" alt="Dr. Grace Okafor, Board Member" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    <h4 class="text-lg font-inter font-semibold text-text-primary mb-2">Dr. Grace Okafor</h4>
+                    <p class="text-accent font-semibold text-sm mb-3">Board Member</p>
+                    <p class="text-text-secondary text-sm mb-4">Environmental scientist and community organizer with deep expertise in climate adaptation strategies.</p>
+                    <div class="text-xs text-text-secondary">
+                        <p>PhD Environmental Science</p>
+                        <p>Board Member since 2020</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Board Governance -->
+            <div class="mt-16 bg-gradient-to-r from-primary-50 to-secondary-50 rounded-2xl p-8">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-inter font-bold text-text-primary mb-4">Governance Excellence</h3>
+                    <p class="text-text-secondary">Our board ensures accountability, strategic direction, and ethical leadership</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-inter font-semibold text-text-primary mb-2">Quarterly Reviews</h4>
+                        <p class="text-sm text-text-secondary">Regular assessment of programs, finances, and strategic progress</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-inter font-semibold text-text-primary mb-2">Diverse Expertise</h4>
+                        <p class="text-sm text-text-secondary">Members bring complementary skills in finance, law, health, and technology</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-inter font-semibold text-text-primary mb-2">Ethical Oversight</h4>
+                        <p class="text-sm text-text-secondary">Commitment to highest standards of integrity and transparency</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-inter font-bold mb-4">Join Our Story of Impact</h2>
+            <p class="text-xl text-primary-100 mb-8">Every great story needs more authors. Add your chapter to our mission of creating lasting change.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-accent text-lg px-8 py-4">Start Your Impact Journey</button>
+                <button class="bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-lg font-inter font-semibold hover:bg-white/30 transition-all duration-300">Learn About Volunteering</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="relative text-white py-16 overflow-hidden">
+
+  <!-- Background Image Layer -->
+  <div class="absolute inset-0 z-0">
+    <img src="assets/img/footer_img.png" alt="Footer Background"
+         class="w-full h-full object-cover opacity-60" />
+  </div>
+
+  <!-- Footer Content -->
+  <div class="relative z-10 bg-black bg-opacity-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+
+        <!-- Logo and Mission -->
+        <div class="md:col-span-2">
+          <div class="flex items-center mb-4">
+            <img src="assets/img/logo_LSF.png" alt="Impact Hub Logo" class="h-10 w-20 object-contain" />
+          </div>
+                    
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+        <div>
+          <h3 class="text-lg font-inter font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="about_us.html" class="text-gray-300 hover:text-primary transition-colors">About Us</a></li>
+            <li><a href="projects.html" class="text-gray-300 hover:text-primary transition-colors">Our Projects</a></li>
+            <li><a href="programs.html" class="text-gray-300 hover:text-primary transition-colors">Programs</a></li>
+            <li><a href="impact_stories.html" class="text-gray-300 hover:text-primary transition-colors">Impact Stories</a></li>
+            <li><a href="contact.html" class="text-gray-300 hover:text-primary transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Get Involved -->
+        <div>
+          <h3 class="text-lg font-inter font-semibold mb-4">Get Involved</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Donate</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Volunteer</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Corporate Partners</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Annual Reports</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Newsletter</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-gray-300 text-sm">
+        <p>&copy; 2025 CWang. All Rights Reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Timeline content toggle
+        function toggleTimelineContent(contentId) {
+            const content = document.getElementById(contentId + '-content');
+            const arrow = document.getElementById(contentId + '-arrow');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                arrow.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                arrow.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Animated counter for mission statistics
+        function animateCounter(element, target, suffix = '') {
+            let current = 0;
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                
+                if (suffix === '%') {
+                    element.textContent = Math.floor(current) + '%';
+                } else if (element.id.includes('stat-2') || element.id.includes('stat-4')) {
+                    element.textContent = Math.floor(current).toLocaleString() + suffix;
+                } else {
+                    element.textContent = Math.floor(current) + suffix;
+                }
+            }, 20);
+        }
+
+        // Trigger counter animation when section is visible
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(document.getElementById('mission-stat-1'), 87, '%');
+                    animateCounter(document.getElementById('mission-stat-2'), 15892);
+                    animateCounter(document.getElementById('mission-stat-3'), 12);
+                    animateCounter(document.getElementById('mission-stat-4'), 98, '%');
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        const missionSection = document.getElementById('mission-stat-1');
+        if (missionSection) {
+            observer.observe(missionSection);
+        }
+
+        // Add fade-in animation to timeline items on scroll
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            timelineObserver.observe(item);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
